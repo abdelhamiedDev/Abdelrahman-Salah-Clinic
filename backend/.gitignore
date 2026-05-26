@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-node_modules/
+# Ignore environment variable files
 .env
 .env.*
-=======
->>>>>>> parent of b0a95a3 (setting up .gitignore, .env, build basic server structure and created the db pool)
+node_modules/
