@@ -11,4 +11,9 @@ const pool = new Pool({
     password: process.env.DB_PASSWORD,
 });
 
+pool.connect()
+  .then(() => console.log('✅ Connected to PostgreSQL'))
+  .catch((err) => console.error('❌ Database connection failed:', err));
+
+
 module.exports = pool;
